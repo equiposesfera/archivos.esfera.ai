@@ -1,0 +1,4 @@
+﻿Tipo,Nombre,Precio,Grupo,Unidad
+Equipo,Andamio metálico,0.16,Equipos auxiliares de obra,hr
+Maquinaria,Mezcladora,30,Hormigones,hr
+Herramienta,Broca para Concreto,16,Accesorio de Herramientas,pza
